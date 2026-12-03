@@ -397,5 +397,6 @@ Rules for contributors and agents: [AGENTS.md](AGENTS.md), [CONTRIBUTING.md](CON
 
 ## License
 
-GPL-3.0, the same as Alcedo Studio. See [LICENSE](LICENSE). Model weights are not part of this
-repository; each model keeps its own license.
+The code and the documentation of this repository have the MIT license (see
+[LICENSE](LICENSE)). Model weights are not part of this repository; each model keeps its own
+license. The README of each model folder in [scripts/ai_models/](scripts/ai_models/) records it.
